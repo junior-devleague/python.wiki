@@ -1,0 +1,4 @@
++ idea
+  + resource
++ idea
+  + resource
