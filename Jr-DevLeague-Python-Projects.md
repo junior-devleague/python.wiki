@@ -7,6 +7,7 @@
     + link to resource
 + [Beginner] _Pkg Mngr_
 + [Intermediate] _Shell Scripting_
+  + [Creating a Here document](https://github.com/junior-devleague/BashScriptingHereDocument)
 
 ###VIM
 + [Beginner] _Text Editor_
@@ -24,13 +25,19 @@
   + Lesson for students experienced in Programming
   + Lesson for students with no programming exp.
 + [Intermediate] _PyGame_
+  + [Intro to PyGame](https://github.com/junior-devleague/PygameProjects/blob/master/FirstPygameProject.md)
+  + [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
 
 ###i3
 
 ###Networking
 + [Beginner] _Intro to IP addresses_
+  + [I'm thinking of a number... Client/Server](https://github.com/junior-devleague/Turing-Number-Guess)
 + [Beginner] _Intro to Ports and Sockets_
+  + [Magic Eight Ball](https://github.com/junior-devleague/magic-eight-ball-socket)
 + [Intermediate] _Networking Protocols (HTTP, FTP, SSH, TELNET)_
++ [Intermediate] tootsie-pop-server - build a simple HTTP server that keeps track of how many visits it's had
+  + [Repo](https://github.com/junior-devleague/tootsie-pop-server)
 
 
 
