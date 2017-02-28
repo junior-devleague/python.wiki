@@ -24,6 +24,7 @@
 + [Beginner] _Intro to Python_ - Data Types
   + Lesson for students experienced in Programming
   + Lesson for students with no programming exp.
++ [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
 + [Intermediate] _PyGame_
   + [Intro to PyGame](https://github.com/junior-devleague/PygameProjects/blob/master/FirstPygameProject.md)
   + [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
@@ -38,6 +39,7 @@
 + [Intermediate] _Networking Protocols (HTTP, FTP, SSH, TELNET)_
 + [Intermediate] tootsie-pop-server - build a simple HTTP server that keeps track of how many visits it's had
   + [Repo](https://github.com/junior-devleague/tootsie-pop-server)
-
++ [Advanced] flask-club - using a server framework to build a more complex web server 
+  + [Repo](https://github.com/junior-devleague/flask-club)
 
 
