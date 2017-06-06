@@ -47,3 +47,7 @@
   + [Repo](https://github.com/junior-devleague/flask-club)
 
 
+###Gaps
++ No existing repos for the VIM, Git/Github, and some of Bash entries in this projects wiki
++ need more bash projects for intermediate and maybe some more beginner
++ need more beginner projects for general Python
