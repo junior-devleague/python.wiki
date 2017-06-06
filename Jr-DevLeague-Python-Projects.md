@@ -51,4 +51,15 @@
 + No existing repos for the VIM, Git/Github, and some of Bash entries in this projects wiki
 + need more bash projects for intermediate and maybe some more beginner
 + need more beginner projects for general Python
+  + python syntax and code style conventions
+  + data types?
+  + data structures (slice of meme project can be modified and extended towards this)
+  + conditionals
+  + using Python for loops effectively
 + older project repos might need to be converted to current projects template
+  + coin-flip-simulator
+  + introduction to pygame
+  + turing-number-guess
+  + magic-eight-ball-socket (needs editing)
+  + tootsie pop server (needs editing)
+  + flask-club (needs editing)
