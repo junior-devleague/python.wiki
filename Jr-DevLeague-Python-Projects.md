@@ -1,6 +1,6 @@
-##Jr DevLeague Python Projects List
+## Jr DevLeague Python Projects List
 
-###Bash
+### Bash
 + [Beginner] _File Nav_
   + pre reqs:
   + resources:
@@ -10,17 +10,17 @@
 + [Intermediate] _Shell Scripting_
   + [Creating a Here document](https://github.com/junior-devleague/BashScriptingHereDocument)
 
-###VIM
+### VIM
 + [Beginner] _Text Editor_
 + [Beginner] _Installing a linter_
 + [Intermediate] _VIM plug-ins_
 
-###GIT/GIT HUB
+### GIT/GIT HUB
 + [Beginner] _Basic Git Commands_
 + [Intermediate] _Fork and Clone_
 + [Advanced] _Branches and Team Projects_
 
-###Python
+### Python
 
 + [Beginner] _Intro to Python_ - Data Types
   + Lesson for students experienced in Programming
@@ -34,7 +34,7 @@
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
 ###i3
 
-###Networking
+### Networking
 + [Beginner] _Intro to IP addresses_
   + [I'm thinking of a number... Client/Server](https://github.com/junior-devleague/Turing-Number-Guess)
 + [Beginner] _Intro to Ports and Sockets_
@@ -47,7 +47,7 @@
   + [Repo](https://github.com/junior-devleague/flask-club)
 
 
-###Gaps
+### Gaps
 + No existing repos for the VIM, Git/Github, and some of Bash entries in this projects wiki
 + need more bash projects for intermediate and maybe some more beginner
 + need more beginner projects for general Python
