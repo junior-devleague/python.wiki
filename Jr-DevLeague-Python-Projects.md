@@ -6,6 +6,7 @@
   + resources:
     + link to resource
 + [Beginner] _Pkg Mngr_
++ [Beginner] [Clean Your Room!](https://github.com/junior-devleague/clean-your-room) - Activity for managing and manipulating files and directories
 + [Intermediate] _Shell Scripting_
   + [Creating a Here document](https://github.com/junior-devleague/BashScriptingHereDocument)
 
@@ -25,10 +26,12 @@
   + Lesson for students experienced in Programming
   + Lesson for students with no programming exp.
 + [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
++ [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
++ [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] _PyGame_
   + [Intro to PyGame](https://github.com/junior-devleague/PygameProjects/blob/master/FirstPygameProject.md)
   + [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
-
++ [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
 ###i3
 
 ###Networking
@@ -36,6 +39,7 @@
   + [I'm thinking of a number... Client/Server](https://github.com/junior-devleague/Turing-Number-Guess)
 + [Beginner] _Intro to Ports and Sockets_
   + [Magic Eight Ball](https://github.com/junior-devleague/magic-eight-ball-socket)
++ [Beginner] [Turing Number Guess](https://github.com/junior-devleague/turing-number-guess) - https://github.com/junior-devleague/turing-number-guess
 + [Intermediate] _Networking Protocols (HTTP, FTP, SSH, TELNET)_
 + [Intermediate] tootsie-pop-server - build a simple HTTP server that keeps track of how many visits it's had
   + [Repo](https://github.com/junior-devleague/tootsie-pop-server)
