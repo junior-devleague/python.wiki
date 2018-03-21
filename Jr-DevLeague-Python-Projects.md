@@ -29,14 +29,18 @@
   + [Solution] [doctors-visit-solution](https://github.com/junior-devleague/doctors-visit-solution/tree/master)
 + [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
 + [Beginner] [cheer-up](https://github.com/junior-devleague/cheer-up) - Activity to practice and learn While Loops
+  + [Solution] [cheer-up](https://github.com/junior-devleague/cheer-up-solution)
 + [Intermediate] [Caesar-Cipher-shifter](https://github.com/junior-devleague/caesar-cipher-shifter) - Encode and decode messages with a Caesar Cipher Shifter Program
-+ [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
+  + [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] _PyGame_
   + [Intro to PyGame](https://github.com/junior-devleague/PygameProjects/blob/master/FirstPygameProject.md)
   + [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
++ [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins)- web scraper!
+  + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
+
 ###i3
 
 ### Networking
@@ -44,7 +48,7 @@
   + [I'm thinking of a number... Client/Server](https://github.com/junior-devleague/Turing-Number-Guess)
 + [Beginner] _Intro to Ports and Sockets_
   + [Magic Eight Ball](https://github.com/junior-devleague/magic-eight-ball-socket)
-+ [Beginner] [Turing Number Guess](https://github.com/junior-devleague/turing-number-guess) - https://github.com/junior-devleague/turing-number-guess
++ [Beginner] [Turing Number Guess](https://github.com/junior-devleague/turing-number-guess) 
 + [Intermediate] _Networking Protocols (HTTP, FTP, SSH, TELNET)_
 + [Intermediate] tootsie-pop-server - build a simple HTTP server that keeps track of how many visits it's had
   + [Repo](https://github.com/junior-devleague/tootsie-pop-server)
