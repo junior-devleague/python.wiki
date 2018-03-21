@@ -1,4 +1,6 @@
 ## Jr DevLeague List of Projects
+- Caesar Cipher Project- encrypting and decrypting user input
+ 
 - Refer to Python for kids for project/repo ideas
 
 ## Operators, Variables, Strings
