@@ -34,9 +34,8 @@
   + [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
-+ [Intermediate] _PyGame_
-  + [Intro to PyGame](https://github.com/junior-devleague/PygameProjects/blob/master/FirstPygameProject.md)
-  + [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
++ [Intermediate] [Intro to PyGame](https://github.com/juniordevleague/PygameProjects/blob/master/FirstPygameProject.md)
+  + [Solution] [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
 + [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins)- web scraper!
   + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
