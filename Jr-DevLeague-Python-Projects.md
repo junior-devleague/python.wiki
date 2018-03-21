@@ -25,7 +25,12 @@
 + [Beginner] _Intro to Python_ - Data Types
   + Lesson for students experienced in Programming
   + Lesson for students with no programming exp.
++ [Beginner] [doctors-visit](https://github.com/junior-devleague/doctors-visit)
+  + [Solution] [doctors-visit-solution](https://github.com/junior-devleague/doctors-visit-solution/tree/master)
 + [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
++ [Beginner] [cheer-up](https://github.com/junior-devleague/cheer-up) - Activity to practice and learn While Loops
++ [Intermediate] [Caesar-Cipher-shifter](https://github.com/junior-devleague/caesar-cipher-shifter) - Encode and decode messages with a Caesar Cipher Shifter Program
++ [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] _PyGame_
