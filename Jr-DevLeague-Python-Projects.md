@@ -32,6 +32,8 @@
   + [Solution] [cheer-up](https://github.com/junior-devleague/cheer-up-solution)
 + [Intermediate] [Caesar-Cipher-shifter](https://github.com/junior-devleague/caesar-cipher-shifter) - Encode and decode messages with a Caesar Cipher Shifter Program
   + [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
++ [Intermediate] [Too Many Rabbits!](https://github.com/junior-devleague/too-many-rabbits) - Introduction to recursion
+  + [Solution] [Too Many Rabbits Solution](https://github.com/junior-devleague/too-many-rabbits-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] [Intro to PyGame](https://github.com/juniordevleague/PygameProjects/blob/master/FirstPygameProject.md)
