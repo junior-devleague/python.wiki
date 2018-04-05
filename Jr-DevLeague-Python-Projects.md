@@ -39,7 +39,7 @@
 + [Intermediate] [Intro to PyGame](https://github.com/juniordevleague/PygameProjects/blob/master/FirstPygameProject.md)
   + [Solution] [Example code for Intro to PyGame](https://github.com/junior-devleague/PygameExampleCode/tree/master/IntroToPygame)
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
-+ [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins)- web scraper!
++ [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins) - web scraper!
   + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
 
 ###i3
