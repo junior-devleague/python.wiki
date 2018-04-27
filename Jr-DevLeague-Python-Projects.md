@@ -34,6 +34,10 @@
   + [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
 + [Intermediate] [Too Many Rabbits!](https://github.com/junior-devleague/too-many-rabbits) - Introduction to recursion
   + [Solution] [Too Many Rabbits Solution](https://github.com/junior-devleague/too-many-rabbits-solution)
++ [Intermediate] [Data Disarray](https://github.com/junior-devleague/data-dissaray) - Bubble Sort Creation
+  + [Solution] [data-disarray](https://github.com/junior-devleague/data-dissaray-solution)
++ [Intermediate] [Clutter and Confusion](https://github.com/junior-devleague/clutter-and-confusion) - Insertion Sort Creation
+  + [Solution] [clutter-and-confusion](https://github.com/junior-devleague/clutter-and-confusion-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] [Intro to PyGame](https://github.com/juniordevleague/PygameProjects/blob/master/FirstPygameProject.md)
@@ -41,13 +45,9 @@
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
 + [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins) - web scraper!
   + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
-+ [Intermediate] [Data Disarray](https://github.com/junior-devleague/data-dissaray)
-  + [Solution] [data-disarray](https://github.com/junior-devleague/data-dissaray-solution)
-+ [Intermediate] [Clutter and Confusion](https://github.com/junior-devleague/clutter-and-confusion)
-  + [Solution] [clutter-and-confusion](https://github.com/junior-devleague/clutter-and-confusion-solution)
-+ [Advanced] [Sort It, Quickly!](https://github.com/junior-devleague/sort-it-quickly)
++ [Advanced] [Sort It, Quickly!](https://github.com/junior-devleague/sort-it-quickly) - Quick Sort Creation
   + [Solution] [sort-it-quickly](https://github.com/junior-devleague/sort-it-quickly-solution)
-+ [Advanced] [Merging Our Powers](https://github.com/junior-devleague/merging-our-powers)
++ [Advanced] [Merging Our Powers](https://github.com/junior-devleague/merging-our-powers) - Merge Sort Creation
   + [Solution] [merging-our-powers](https://github.com/junior-devleague/merging-our-powers-solution)
 
 ###i3
