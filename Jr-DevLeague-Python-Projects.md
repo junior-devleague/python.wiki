@@ -41,6 +41,14 @@
 + [Intermediate] [Qutie Pys](https://github.com/junior-devleague/qutie-pys-python) - Activity for using PyQt5 for simple graphics
 + [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins) - web scraper!
   + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
++ [Intermediate] [Data Disarray](https://github.com/junior-devleague/data-dissaray)
+  + [Solution] [data-disarray](https://github.com/junior-devleague/data-dissaray-solution)
++ [Intermediate] [Clutter and Confusion](https://github.com/junior-devleague/clutter-and-confusion)
+  + [Solution] [clutter-and-confusion](https://github.com/junior-devleague/clutter-and-confusion-solution)
++ [Advanced] [Sort It, Quickly!](https://github.com/junior-devleague/sort-it-quickly)
+  + [Solution] [sort-it-quickly](https://github.com/junior-devleague/sort-it-quickly-solution)
++ [Advanced] [Merging Our Powers](https://github.com/junior-devleague/merging-our-powers)
+  + [Solution] [merging-our-powers](https://github.com/junior-devleague/merging-our-powers-solution)
 
 ###i3
 
