@@ -28,16 +28,16 @@
 + [Beginner] [doctors-visit](https://github.com/junior-devleague/doctors-visit)
   + [Solution] [doctors-visit-solution](https://github.com/junior-devleague/doctors-visit-solution/tree/master)
 + [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
-+ [Beginner] [cheer-up](https://github.com/junior-devleague/cheer-up) - Activity to practice and learn While Loops
-  + [Solution] [cheer-up](https://github.com/junior-devleague/cheer-up-solution)
++ [Beginner] [Cheer Up!](https://github.com/junior-devleague/cheer-up) - Activity to practice and learn While Loops
+  + [Solution] [cheer-up-solution](https://github.com/junior-devleague/cheer-up-solution)
 + [Intermediate] [Caesar-Cipher-shifter](https://github.com/junior-devleague/caesar-cipher-shifter) - Encode and decode messages with a Caesar Cipher Shifter Program
   + [Solution] [Caesar Cipher Shifter Solution](https://github.com/junior-devleague/caesar-cipher-shifter-solution)
 + [Intermediate] [Too Many Rabbits!](https://github.com/junior-devleague/too-many-rabbits) - Introduction to recursion
   + [Solution] [Too Many Rabbits Solution](https://github.com/junior-devleague/too-many-rabbits-solution)
 + [Intermediate] [Data Disarray](https://github.com/junior-devleague/data-dissaray) - Bubble Sort Creation
-  + [Solution] [data-disarray](https://github.com/junior-devleague/data-dissaray-solution)
+  + [Solution] [data-disarray-solution](https://github.com/junior-devleague/data-dissaray-solution)
 + [Intermediate] [Clutter and Confusion](https://github.com/junior-devleague/clutter-and-confusion) - Insertion Sort Creation
-  + [Solution] [clutter-and-confusion](https://github.com/junior-devleague/clutter-and-confusion-solution)
+  + [Solution] [clutter-and-confusion-solution](https://github.com/junior-devleague/clutter-and-confusion-solution)
 + [Intermediate] [One Slice of Meme, Please.](https://github.com/junior-devleague/one-slice-of-meme) - Activity for manipulating Python lists
 + [Intermediate] [OMG, Q Argh codes!](https://github.com/junior-devleague/omg-not-qrcodes) - Activity for working with Python dictionaries and arrays
 + [Intermediate] [Intro to PyGame](https://github.com/juniordevleague/PygameProjects/blob/master/FirstPygameProject.md)
@@ -46,9 +46,9 @@
 + [Int/Advanced] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins) - web scraper!
   + [Solution] [a-bit-of-coins](https://github.com/junior-devleague/a-bit-of-coins-solution)
 + [Advanced] [Sort It, Quickly!](https://github.com/junior-devleague/sort-it-quickly) - Quick Sort Creation
-  + [Solution] [sort-it-quickly](https://github.com/junior-devleague/sort-it-quickly-solution)
+  + [Solution] [sort-it-quickly-solution](https://github.com/junior-devleague/sort-it-quickly-solution)
 + [Advanced] [Merging Our Powers](https://github.com/junior-devleague/merging-our-powers) - Merge Sort Creation
-  + [Solution] [merging-our-powers](https://github.com/junior-devleague/merging-our-powers-solution)
+  + [Solution] [merging-our-powers-solution](https://github.com/junior-devleague/merging-our-powers-solution)
 
 ###i3
 
