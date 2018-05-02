@@ -25,6 +25,8 @@
 + [Beginner] _Intro to Python_ - Data Types
   + Lesson for students experienced in Programming
   + Lesson for students with no programming exp.
++ [Beginner] [Listlessly Learning](https://github.com/junior-devleague/listlessly-learning) - Introduction to lists, tuples, and dictionaries
+  + [Solution] [listlessly-learning-solution](https://github.com/junior-devleague/listlessly-learning-solution)
 + [Beginner] [doctors-visit](https://github.com/junior-devleague/doctors-visit)
   + [Solution] [doctors-visit-solution](https://github.com/junior-devleague/doctors-visit-solution/tree/master)
 + [Beginner] [_Coin Flip Simulator_](https://github.com/junior-devleague/coin-flip-simulator) - A simple program using random numbers and user input
